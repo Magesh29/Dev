@@ -1,0 +1,19 @@
+{
+  "collectionUrl": "https://ado.yourbank.local/tfs/DefaultCollection",
+  "project": "YourProject",
+  "apiVersion": "7.0",
+  "workItemTypes": {
+    "epic": "Epic",
+    "feature": "Feature",
+    "story": "User Story"
+  },
+  "fields": {
+    "storyPoints": "Microsoft.VSTS.Scheduling.StoryPoints",
+    "acceptanceCriteria": "Microsoft.VSTS.Common.AcceptanceCriteria",
+    "priority": "Microsoft.VSTS.Common.Priority"
+  },
+  "defaults": {
+    "areaPath": "YourProject\\YourTeam",
+    "iterationPath": "YourProject"
+  }
+}
